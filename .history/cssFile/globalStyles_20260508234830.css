@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#222;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+}
+
+.container{
+    width:90%;
+    margin:20px auto;
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    width:300px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+button{
+    padding:10px;
+    background:#222;
+    color:white;
+    border:none;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+input, textarea{
+    width:100%;
+    margin:5px 0;
+    padding:10px;
+}
+
+
+/* =========================
+   SIMPLE ANIMATIONS
+========================= */
+
+.card{
+    animation:fadeIn 1s ease;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+@keyframes fadeIn{
+
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}

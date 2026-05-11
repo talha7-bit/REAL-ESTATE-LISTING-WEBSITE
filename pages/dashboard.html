@@ -1,23 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-<meta charset="UTF-8">
-<title>Dashboard</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Inventory Dashboard</title>
 
-<link rel="stylesheet" href="../cssFile/globalStyles.css">
-
-<!-- Chart.js for graphical view -->
-<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="../cssFile/globalStyles.css" />
 </head>
 
 <body>
 
-<header>
 
-<h1>Admin Dashboard</h1>
+ <header>
+    <h1>Smart Inventory Dashboard</h1>
 
-<nav>
+   <nav>
 <a href="../index.html">Home</a>
 <a href="properties.html">Properties</a>
 <a href="agents.html">Agents</a>
@@ -27,135 +24,328 @@
 <a href="contact.html">Contact</a>
 <a href="about.html">About</a>
 </nav>
+  </header>
 
-</header>
+  <!-- DASHBOARD OVERVIEW -->
+  <section class="container">
 
-<!-- DASHBOARD OVERVIEW -->
-<section class="container">
+    <div class="card">
+      <h1>Smart Inventory Dashboard</h1>
 
-<div class="card">
-<h2>Dashboard Overview</h2>
-<p>Manage all property stock, users, and system operations from one central control panel.</p>
-</div>
+      <p>
+        Manage inventory records, monitor analytics, track orders,
+        control stock, and handle product operations from one centralized
+        dashboard system.
+      </p>
+    </div>
 
-</section>
+  </section>
 
-<!-- CRUD OPERATIONS -->
-<section class="container">
+  <!-- QUICK ACTIONS -->
+  <section class="container">
 
-<!-- VIEW STOCK -->
-<div class="card">
-<h3>📊 View All Stock</h3>
-<p>Check all available property listings in the system database.</p>
-<button onclick="alert('Opening Stock List')">View Stock</button>
-</div>
+    <div class="card">
+      <h2>📦 View Inventory</h2>
 
-<!-- INSERT STOCK -->
-<div class="card">
-<h3>➕ Insert New Stock</h3>
-<p>Add new property listings including houses, apartments, and commercial buildings.</p>
-<button onclick="alert('Insert New Stock Form')">Insert Stock</button>
-</div>
+      <p>
+        Browse all products with category, quantity, pricing,
+        and stock status information.
+      </p>
 
-<!-- UPDATE STOCK -->
-<div class="card">
-<h3>✏️ Update Stock</h3>
-<p>Edit existing property details like price, location, and availability.</p>
-<button onclick="alert('Update Stock Section')">Update Stock</button>
-</div>
+      <button>View Products</button>
+    </div>
 
-<!-- DELETE STOCK -->
-<div class="card">
-<h3>🗑️ Delete Stock</h3>
-<p>Remove outdated or sold property listings from system.</p>
-<button onclick="alert('Delete Stock Panel')">Delete Stock</button>
-</div>
+    <div class="card">
+      <h2>➕ Add Product</h2>
 
-</section>
+      <p>
+        Insert new products into the inventory management database.
+      </p>
 
-<!-- STATISTICS SECTION -->
-<section class="container">
+      <button>Add Item</button>
+    </div>
 
-<div class="card">
-<h2>System Statistics</h2>
-<p>Total Properties: 10,000+</p>
-<p>Active Listings: 5,000+</p>
-<p>Sold Properties: 3,200+</p>
-<p>Pending Approval: 450+</p>
-</div>
+    <div class="card">
+      <h2>✏️ Update Product</h2>
 
-<div class="card">
-<h2>User Activity</h2>
-<p>New Users Today: 120</p>
-<p>Logged-in Users: 1,450</p>
-<p>Agents Active: 200+</p>
-</div>
+      <p>
+        Modify existing product details including quantity and pricing.
+      </p>
 
-</section>
+      <button>Update Data</button>
+    </div>
 
-<!-- GRAPHICAL VIEW (REQUIRED) -->
-<section class="container">
+    <div class="card">
+      <h2>🗑️ Delete Product</h2>
 
-<div class="card">
-<h2>📈 Stock Database Graph</h2>
+      <p>
+        Remove outdated inventory items from the stock management system.
+      </p>
 
-<canvas id="stockChart"></canvas>
+      <button>Delete Item</button>
+    </div>
 
-<script>
-const ctx = document.getElementById('stockChart');
+    <div class="card">
+      <h2>📤 Export CSV</h2>
 
-new Chart(ctx, {
-type: 'bar',
-data: {
-labels: ['Houses', 'Apartments', 'Commercial', 'Plots'],
-datasets: [{
-label: 'Property Stock Distribution',
-data: [4000, 3000, 2000, 1000],
-borderWidth: 1
-}]
-},
-options: {
-responsive: true,
-scales: {
-y: {
-beginAtZero: true
-}
-}
-}
-});
-</script>
+      <p>
+        Download all inventory records into CSV format for reporting.
+      </p>
 
-</div>
+      <button>Export File</button>
+    </div>
 
-</section>
+    <div class="card">
+      <h2>📊 Analytics</h2>
 
-<!-- QUICK ACTIONS -->
-<section class="container">
+      <p>
+        Monitor stock statistics, reports, and graphical inventory trends.
+      </p>
 
-<div class="card">
-<h2>Quick Actions</h2>
-<p>✔ Approve new property listings</p>
-<p>✔ Reject fake listings</p>
-<p>✔ Manage agents</p>
-<p>✔ Monitor system traffic</p>
-</div>
+      <button>View Reports</button>
+    </div>
 
-</section>
+  </section>
 
-<!-- SECURITY INFO -->
-<section class="container">
+  <!-- STATISTICS -->
+  <section class="container">
 
-<div class="card">
-<h2>Security & System Status</h2>
-<p>🟢 Server Running</p>
-<p>🟢 Database Connected</p>
-<p>🟡 Storage Usage: 70%</p>
-<p>🟢 Authentication Secure</p>
-</div>
+    <div class="card">
+      <h2>Total Products</h2>
+      <h1>1200+</h1>
 
-</section>
+      <p>
+        Products currently available in inventory database.
+      </p>
+    </div>
 
-<script src="../jsFile/jsFunctions.js"></script>
+    <div class="card">
+      <h2>In Stock</h2>
+      <h1>950+</h1>
+
+      <p>
+        Products available for customers and active orders.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Low Stock</h2>
+      <h1>120</h1>
+
+      <p>
+        Products requiring immediate restocking.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Out Of Stock</h2>
+      <h1>35</h1>
+
+      <p>
+        Currently unavailable products in warehouse.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- GRAPH SECTION -->
+  <section class="container">
+
+    <div class="card">
+      <h2>📈 Stock Analytics</h2>
+
+      <div>
+
+        <p>Electronics</p>
+        <progress value="90" max="100"></progress>
+
+        <p>Clothing</p>
+        <progress value="70" max="100"></progress>
+
+        <p>Accessories</p>
+        <progress value="55" max="100"></progress>
+
+        <p>Stationery</p>
+        <progress value="40" max="100"></progress>
+
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>🍩 Stock Breakdown</h2>
+
+      <p>✔ Available Products : 80%</p>
+      <progress value="80" max="100"></progress>
+
+      <p>⚠ Low Stock : 15%</p>
+      <progress value="15" max="100"></progress>
+
+      <p>❌ Out Of Stock : 5%</p>
+      <progress value="5" max="100"></progress>
+
+    </div>
+
+  </section>
+
+  <!-- INVENTORY TABLE -->
+  <section class="container">
+
+    <div class="card">
+
+      <h2>📋 Inventory Records</h2>
+
+      <table>
+
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Product</th>
+            <th>Category</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>1</td>
+            <td>Laptop</td>
+            <td>Electronics</td>
+            <td>50</td>
+            <td>$800</td>
+            <td>In Stock</td>
+          </tr>
+
+          <tr>
+            <td>2</td>
+            <td>T-Shirt</td>
+            <td>Clothing</td>
+            <td>15</td>
+            <td>$25</td>
+            <td>Low Stock</td>
+          </tr>
+
+          <tr>
+            <td>3</td>
+            <td>Headphones</td>
+            <td>Accessories</td>
+            <td>0</td>
+            <td>$120</td>
+            <td>Out Of Stock</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+  </section>
+
+  <!-- ADD PRODUCT FORM -->
+  <section class="container">
+
+    <div class="card">
+
+      <h2>➕ Insert New Product</h2>
+
+      <form>
+
+        <input type="text" placeholder="Product Name" />
+
+        <input type="text" placeholder="Category" />
+
+        <input type="number" placeholder="Price" />
+
+        <input type="number" placeholder="Quantity" />
+
+        <button type="submit">Add Product</button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+  <!-- RECENT ORDERS -->
+  <section class="container">
+
+    <div class="card">
+
+      <h2>📦 Recent Orders</h2>
+
+      <p>Order #1001 — Laptop — $800</p>
+      <p>Order #1002 — Shoes — $120</p>
+      <p>Order #1003 — Headphones — $90</p>
+      <p>Order #1004 — Smart Watch — $250</p>
+      <p>Order #1005 — Backpack — $60</p>
+
+    </div>
+
+    <div class="card">
+
+      <h2>⚠️ Low Stock Alerts</h2>
+
+      <p>Mouse — Remaining Qty: 5</p>
+      <p>Keyboard — Remaining Qty: 3</p>
+      <p>Monitor — Remaining Qty: 2</p>
+      <p>USB Cable — Remaining Qty: 7</p>
+
+    </div>
+
+  </section>
+
+  <!-- ACTIVITY LOG -->
+  <section class="container">
+
+    <div class="card">
+
+      <h2>📝 Recent Activity</h2>
+
+      <p>✔ Product Added Successfully</p>
+      <p>✔ Inventory Updated</p>
+      <p>✔ CSV File Exported</p>
+      <p>✔ Product Deleted</p>
+      <p>✔ Stock Report Generated</p>
+
+    </div>
+
+  </section>
+
+  <!-- SYSTEM STATUS -->
+  <section class="container">
+
+    <div class="card">
+
+      <h2>🛡️ System Status</h2>
+
+      <p>🟢 Database Connected</p>
+      <p>🟢 Server Running</p>
+      <p>🟢 Authentication Active</p>
+      <p>🟡 Storage Usage : 72%</p>
+      <p>🟢 Backup Completed</p>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+
+    <h2>Smart Inventory System</h2>
+
+    <p>
+      Advanced inventory management dashboard for tracking
+      products, orders, analytics, and warehouse operations.
+    </p>
+
+    <p>
+      © 2026 Smart Inventory Dashboard. All Rights Reserved.
+    </p>
+
+ </footer>
 
 </body>
 </html>

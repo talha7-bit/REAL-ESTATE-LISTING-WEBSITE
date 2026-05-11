@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="../cssFile/globalStyles.css">
+
+<!-- Chart.js for graphical view -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header>
+
+<h1>Admin Dashboard</h1>
+
+<nav>
+<a href="../index.html">Home</a>
+<a href="properties.html">Properties</a>
+<a href="agents.html">Agents</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="login.html">Login</a>
+<a href="register.html">Register</a>
+<a href="contact.html">Contact</a>
+<a href="about.html">About</a>
+</nav>
+
+</header>
+
+<!-- DASHBOARD OVERVIEW -->
+<section class="container">
+
+<div class="card">
+<h2>Dashboard Overview</h2>
+<p>Manage all property stock, users, and system operations from one central control panel.</p>
+</div>
+
+</section>
+
+<!-- CRUD OPERATIONS -->
+<section class="container">
+
+<!-- VIEW STOCK -->
+<div class="card">
+<h3>📊 View All Stock</h3>
+<p>Check all available property listings in the system database.</p>
+<button onclick="alert('Opening Stock List')">View Stock</button>
+</div>
+
+<!-- INSERT STOCK -->
+<div class="card">
+<h3>➕ Insert New Stock</h3>
+<p>Add new property listings including houses, apartments, and commercial buildings.</p>
+<button onclick="alert('Insert New Stock Form')">Insert Stock</button>
+</div>
+
+<!-- UPDATE STOCK -->
+<div class="card">
+<h3>✏️ Update Stock</h3>
+<p>Edit existing property details like price, location, and availability.</p>
+<button onclick="alert('Update Stock Section')">Update Stock</button>
+</div>
+
+<!-- DELETE STOCK -->
+<div class="card">
+<h3>🗑️ Delete Stock</h3>
+<p>Remove outdated or sold property listings from system.</p>
+<button onclick="alert('Delete Stock Panel')">Delete Stock</button>
+</div>
+
+</section>
+
+<!-- STATISTICS SECTION -->
+<section class="container">
+
+<div class="card">
+<h2>System Statistics</h2>
+<p>Total Properties: 10,000+</p>
+<p>Active Listings: 5,000+</p>
+<p>Sold Properties: 3,200+</p>
+<p>Pending Approval: 450+</p>
+</div>
+
+<div class="card">
+<h2>User Activity</h2>
+<p>New Users Today: 120</p>
+<p>Logged-in Users: 1,450</p>
+<p>Agents Active: 200+</p>
+</div>
+
+</section>
+
+<!-- GRAPHICAL VIEW (REQUIRED) -->
+<section class="container">
+
+<div class="card">
+<h2>📈 Stock Database Graph</h2>
+
+<canvas id="stockChart"></canvas>
+
+<script>
+const ctx = document.getElementById('stockChart');
+
+new Chart(ctx, {
+type: 'bar',
+data: {
+labels: ['Houses', 'Apartments', 'Commercial', 'Plots'],
+datasets: [{
+label: 'Property Stock Distribution',
+data: [4000, 3000, 2000, 1000],
+borderWidth: 1
+}]
+},
+options: {
+responsive: true,
+scales: {
+y: {
+beginAtZero: true
+}
+}
+}
+});
+</script>
+
+</div>
+
+</section>
+
+<!-- QUICK ACTIONS -->
+<section class="container">
+
+<div class="card">
+<h2>Quick Actions</h2>
+<p>✔ Approve new property listings</p>
+<p>✔ Reject fake listings</p>
+<p>✔ Manage agents</p>
+<p>✔ Monitor system traffic</p>
+</div>
+
+</section>
+
+<!-- SECURITY INFO -->
+<section class="container">
+
+<div class="card">
+<h2>Security & System Status</h2>
+<p>🟢 Server Running</p>
+<p>🟢 Database Connected</p>
+<p>🟡 Storage Usage: 70%</p>
+<p>🟢 Authentication Secure</p>
+</div>
+
+</section>
+
+<script src="../jsFile/jsFunctions.js"></script>
+
+</body>
+</html>
